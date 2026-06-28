@@ -1,0 +1,6 @@
+{
+  "name": "CivicHero AI",
+  "description": "An AI-powered hyperlocal community problem-solving platform enabling citizens to report civic issues and collaborate on resolutions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
